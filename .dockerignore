@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+backend
+storybook-static
+.storybook
+*.log
+.DS_Store
+README*
+.env
+.env.*
+!.env.example

@@ -17,6 +17,16 @@ services:
       - "27017:27017"
     volumes:
       - mongo_data:/data/db
+  frontend:
+    build:
+      context: .
+      args:
+        VITE_API_BASE_URL: ""
+    container_name: modular-form-creator-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
 
 volumes:
   mongo_data:
